@@ -2,7 +2,7 @@
 
 An image classifier that sorts photos of waste into ten categories: battery, biological, cardboard, clothes, glass, metal, paper, plastic, shoes, and trash. The model is small enough to run in the browser, so photos never leave the user's device.
 
-This repository holds the machine learning part: data preparation, training, evaluation, and the exported model. The interactive page is part of my [portfolio site](https://github.com/satyamahinsa/portfolio-website) and is not released yet.
+This repository holds the machine learning part: data preparation, training, evaluation, and the exported model. **[Try it live](https://satyamahinsa.my.id/projects/waste-sorter).** The code of the page is in my [portfolio site repository](https://github.com/satyamahinsa/portfolio-website).
 
 ## Results
 

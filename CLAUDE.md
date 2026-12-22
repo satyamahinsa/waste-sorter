@@ -7,7 +7,7 @@ This document has two readers:
 - **The project owner**, to learn the project from start to finish.
 - **Claude Code**, as working rules for every session. The specific rules are in [section 13](#13-working-rules-for-claude).
 
-**Status (22 December 2026): the real model runs on the website page. MobileNetV3-Large reaches a macro-F1 of 94.60% and an accuracy of 95.38% on the test data. The page and its tests are on the `waste-sorter` branch of the portfolio site repository, not merged or released yet. This repository is on GitHub as [waste-sorter](https://github.com/satyamahinsa/waste-sorter). Remaining: field test, tests on phones and other browsers, then release.** Progress is tracked in [section 12](#12-progress-checklist).
+**Status (22 December 2026): the real model runs on the website page. MobileNetV3-Large reaches a macro-F1 of 94.60% and an accuracy of 95.38% on the test data. The page was released on 22 December 2026 at [satyamahinsa.my.id/projects/waste-sorter](https://satyamahinsa.my.id/projects/waste-sorter), with a project card on the home page. This repository is on GitHub as [waste-sorter](https://github.com/satyamahinsa/waste-sorter). Remaining: field test, tests on phones and other browsers, and a demo GIF.** Progress is tracked in [section 12](#12-progress-checklist).
 
 ## Table of Contents
 
@@ -719,7 +719,7 @@ Stages 5 to 7 can run in parallel with training, because they use mock predictio
 - [x] Stage 6: Auto Sort (50 files, including 4 corrupt or rejected ones, in about 22 seconds, including the model download on the same computer)
 - [x] Stage 7: Throw Mode
 - [ ] Stage 8: Install the real model (installed and passes the parity test; phone latency not measured yet)
-- [ ] Stage 9: Test and release
+- [ ] Stage 9: Test and release (released; the field test and tests on phones and other browsers are still open)
 - [ ] Stage 10: Portfolio
 
 ### Experiment Results
@@ -761,7 +761,8 @@ Fill in measured numbers only.
 - The guide dots and the throw movement use one shared function.
 - Follow the layout draft in section 8. Reuse the portfolio site's components, colors, and fonts; do not create a new style.
 - In the portfolio site repository, work on the `waste-sorter` branch, created from `main`. Do not change other pages, including the food calorie estimator, which has its own branch.
-- Add the project card to the site's home page only after approval.
+- The project card is the `waste-sorter` entry in the site's `src/content/profile.ts`. The page reads its category and year from there.
+- A push to the site's `main` updates the live site at once. Push it only after approval.
 
 **Workflow**
 
