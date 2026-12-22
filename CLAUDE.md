@@ -7,7 +7,7 @@ This document has two readers:
 - **The project owner**, to learn the project from start to finish.
 - **Claude Code**, as working rules for every session. The specific rules are in [section 13](#13-working-rules-for-claude).
 
-**Status (22 December 2026): the real model runs on the website page. MobileNetV3-Large reaches a macro-F1 of 94.60% and an accuracy of 95.38% on the test data. The page is committed on the `waste-sorter` branch of the portfolio site repository, but not pushed. This repository is on GitHub as [waste-sorter](https://github.com/satyamahinsa/waste-sorter). Remaining: field test, tests on phones and other browsers, then release.** Progress is tracked in [section 12](#12-progress-checklist).
+**Status (22 December 2026): the real model runs on the website page. MobileNetV3-Large reaches a macro-F1 of 94.60% and an accuracy of 95.38% on the test data. The page and its tests are on the `waste-sorter` branch of the portfolio site repository, not merged or released yet. This repository is on GitHub as [waste-sorter](https://github.com/satyamahinsa/waste-sorter). Remaining: field test, tests on phones and other browsers, then release.** Progress is tracked in [section 12](#12-progress-checklist).
 
 ## Table of Contents
 
@@ -564,7 +564,7 @@ waste_sorter_interactive/
 
 - `model/` holds the same three files the page uses. When the model changes, update both places.
 - `.gitattributes` keeps the line endings of `splits/` and `model/`, because their fingerprints are checked byte for byte.
-- These folders stay on the owner's computer and are not committed: `parity/` (200 photos for the parity test) and `web/` (page tests).
+- `parity/` (200 photos for the parity test) stays on the owner's computer and is not committed.
 - The README has no demo GIF yet (Stage 10).
 
 The page is in the portfolio site repository (`portfolio-website`), on the `waste-sorter` branch:
@@ -572,6 +572,7 @@ The page is in the portfolio site repository (`portfolio-website`), on the `wast
 ```text
 portfolio_website/
 ├── public/models/waste-sorter/          # model.onnx, model-metadata.json, evaluation.json
+├── tests/waste-sorter/                  # page tests, with their own packages
 └── src/
     ├── app/projects/waste-sorter/page.tsx
     └── components/waste-sorter/
@@ -592,15 +593,17 @@ portfolio_website/
 | Open the page at `localhost:3000/projects/waste-sorter` | Portfolio site, `waste-sorter` branch | `npm run dev` |
 | Data and model tests | Project folder | `python -m unittest discover -s tests` |
 | Notebooks on generated data (about 10 minutes) | `tests/` | `python -m unittest -v slow_notebooks` |
-| Logic tests | `web/` | `npm test` |
-| Flow tests in Edge (the site must be running) | `web/` | `npm run e2e` |
+| Logic tests of the page | Portfolio site, `tests/waste-sorter/` | `npm test` |
+| Flow tests in Edge (the site must be running) | Portfolio site, `tests/waste-sorter/` | `npm run e2e` |
 
-The tests look for the site in `../../portfolio_website`, seen from the project folder. Set the environment variable `SITE_DIR` if the `waste-sorter` branch is checked out somewhere else.
+The page tests need `npm install` in their own folder once, and `PARITY_DIR` set to the `parity/` folder of this repository. Without it, the comparison with Python is skipped.
+
+The Python tests look for the site in `../../portfolio_website`, seen from the project folder. Set the environment variable `SITE_DIR` if the `waste-sorter` branch is checked out somewhere else.
 
 ### Replacing the Model
 
 1. Replace all three files in `public/models/waste-sorter/` together. Notebook 04 writes them and `classifier/model.ts` reads them, so no number in the code needs to change.
-2. Run `npm test` and `npm run e2e`. They check the model fingerprint and repeat the 200-photo comparison with Python.
+2. Run `npm test` and `npm run e2e` in `tests/waste-sorter/`, with `PARITY_DIR` set. They check the model fingerprint and repeat the 200-photo comparison with Python.
 
 After the field test, fill in `field` in `evaluation.json` with the number of photos and the number correct. The page then shows it automatically.
 
