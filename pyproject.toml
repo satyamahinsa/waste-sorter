@@ -1,0 +1,5 @@
+# Style settings for the Python code in this repository: the notebooks in notebooks/ and the tests in tests/.
+# Run a check with: ruff check .
+
+[tool.ruff]
+line-length = 120

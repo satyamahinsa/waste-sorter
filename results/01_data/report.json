@@ -1,0 +1,66 @@
+{
+  "dataset": "sumn2u/garbage-classification-v2",
+  "counts_match_version_12": true,
+  "seed": 42,
+  "thresholds": {
+    "phash_max_distance": 6,
+    "thumb_max_mae": 12.0
+  },
+  "images_found": 12259,
+  "images_kept": 12259,
+  "excluded": {},
+  "near_duplicate_pairs": 27,
+  "near_duplicate_pairs_with_different_labels": 1,
+  "largest_group": 3,
+  "share_with_less_than_half_visible_after_crop": 0.1351,
+  "split_counts": {
+    "train": {
+      "battery": 532,
+      "biological": 489,
+      "cardboard": 987,
+      "clothes": 1323,
+      "glass": 1219,
+      "metal": 649,
+      "paper": 935,
+      "plastic": 1116,
+      "shoes": 1011,
+      "trash": 317
+    },
+    "val": {
+      "battery": 113,
+      "biological": 104,
+      "cardboard": 213,
+      "clothes": 284,
+      "glass": 258,
+      "metal": 142,
+      "paper": 199,
+      "plastic": 241,
+      "shoes": 219,
+      "trash": 67
+    },
+    "test": {
+      "battery": 111,
+      "biological": 106,
+      "cardboard": 211,
+      "clothes": 285,
+      "glass": 259,
+      "metal": 139,
+      "paper": 202,
+      "plastic": 240,
+      "shoes": 219,
+      "trash": 69
+    }
+  },
+  "split_sha256": {
+    "train.csv": "90734ed046fdf6e7485916ebfb9bffb604d3aba9d1008c8c993d79d2b90a8970",
+    "val.csv": "880efd04091ee7e3bd806e457aa9d3983b1445dac2e6a7098e783101f69c247c",
+    "test.csv": "fa172b54309c2e7c3df745a87f003e8453b1662a09b4838c0ed6e505455f26b1"
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1",
+    "pillow": "13.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "MobileNetV3-Large",
+  "version": "v1.0",
+  "labels": [
+    "battery",
+    "biological",
+    "cardboard",
+    "clothes",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "shoes",
+    "trash"
+  ],
+  "input_size": 224,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "temperature": 2.0291,
+  "threshold": 0.78,
+  "sha256": "cc26526341d7f1322230109c854a60c17454c798af1f94f9e1c1cf89e4e8dc62"
+}

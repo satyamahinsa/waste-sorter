@@ -1,0 +1,4 @@
+model,runs,macro-F1,std,accuracy,trash F1,size MB,minutes per run
+MobileNetV3-Large,3,94.84,0.31,95.54,85.63,16.9,26.53
+EfficientNet-B0,3,95.75,0.21,96.27,88.35,16.1,24.83
+ConvNeXt-Tiny,1,97.41,,97.72,92.42,111.3,28.4

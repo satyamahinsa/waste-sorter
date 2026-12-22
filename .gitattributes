@@ -1,0 +1,6 @@
+# Text files are stored with LF line endings.
+* text=auto
+
+# Never converted: their SHA-256 fingerprints are checked byte for byte.
+splits/*.csv -text
+model/* -text

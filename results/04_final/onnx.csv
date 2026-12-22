@@ -1,0 +1,4 @@
+model,ONNX size (MB),"ms per photo, 1 CPU thread",optimization that matches,"difference, PyTorch","difference, all","difference, basic","difference, off"
+MobileNetV3-Large,17.1,7.1,all,2.9e-05,4.9e-05,4e-05,4e-05
+EfficientNet-B0,16.5,,none,0.56,1.9,0.94,0.94
+ConvNeXt-Tiny,111.9,114.2,all,9.8e-06,4.6e-06,4.6e-06,4.6e-06

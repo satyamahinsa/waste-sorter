@@ -1,0 +1,98 @@
+{
+  "photos": 1841,
+  "correct": 1756,
+  "macro_f1": 0.946,
+  "field": null,
+  "per_class": [
+    {
+      "label": "battery",
+      "precision": 0.9909,
+      "recall": 0.982,
+      "f1": 0.9864,
+      "photos": 111,
+      "confused_with": "glass",
+      "confused_photos": 1
+    },
+    {
+      "label": "biological",
+      "precision": 0.9541,
+      "recall": 0.9811,
+      "f1": 0.9674,
+      "photos": 106,
+      "confused_with": "plastic",
+      "confused_photos": 1
+    },
+    {
+      "label": "cardboard",
+      "precision": 0.9665,
+      "recall": 0.9573,
+      "f1": 0.9619,
+      "photos": 211,
+      "confused_with": "paper",
+      "confused_photos": 3
+    },
+    {
+      "label": "clothes",
+      "precision": 0.9794,
+      "recall": 1.0,
+      "f1": 0.9896,
+      "photos": 285,
+      "confused_with": null,
+      "confused_photos": 0
+    },
+    {
+      "label": "glass",
+      "precision": 0.9535,
+      "recall": 0.9498,
+      "f1": 0.9516,
+      "photos": 259,
+      "confused_with": "metal",
+      "confused_photos": 5
+    },
+    {
+      "label": "metal",
+      "precision": 0.9097,
+      "recall": 0.9424,
+      "f1": 0.9258,
+      "photos": 139,
+      "confused_with": "plastic",
+      "confused_photos": 3
+    },
+    {
+      "label": "paper",
+      "precision": 0.9492,
+      "recall": 0.9257,
+      "f1": 0.9373,
+      "photos": 202,
+      "confused_with": "cardboard",
+      "confused_photos": 6
+    },
+    {
+      "label": "plastic",
+      "precision": 0.9485,
+      "recall": 0.9208,
+      "f1": 0.9345,
+      "photos": 240,
+      "confused_with": "glass",
+      "confused_photos": 8
+    },
+    {
+      "label": "shoes",
+      "precision": 0.9682,
+      "recall": 0.9726,
+      "f1": 0.9704,
+      "photos": 219,
+      "confused_with": "biological",
+      "confused_photos": 2
+    },
+    {
+      "label": "trash",
+      "precision": 0.8286,
+      "recall": 0.8406,
+      "f1": 0.8345,
+      "photos": 69,
+      "confused_with": "plastic",
+      "confused_photos": 3
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+run,model,timm_name,seed,val_loss,val_accuracy,val_macro_f1,best_epoch,epochs,train_minutes,parameters_million,approx_size_mb,torch,timm,device
+convnext_tiny_seed42,convnext_tiny,convnext_tiny.fb_in22k_ft_in1k,42,0.15503183007240295,0.9771739130434782,0.9740640656148191,21,26,28.4,27.83,111.3,2.11.0+cu130,1.0.30,Tesla T4
+efficientnet_b0_seed42,efficientnet_b0,efficientnet_b0.ra_in1k,42,0.1817052960395813,0.9652173913043478,0.9590961512005585,19,24,24.1,4.02,16.1,2.11.0+cu130,1.0.30,Tesla T4
+efficientnet_b0_seed43,efficientnet_b0,efficientnet_b0.ra_in1k,43,0.1915440708398819,0.9592391304347826,0.9551448796942033,18,23,22.7,4.02,16.1,2.11.0+cu130,1.0.30,Tesla T4
+efficientnet_b0_seed44,efficientnet_b0,efficientnet_b0.ra_in1k,44,0.1825357973575592,0.9635869565217391,0.9583948899478525,26,28,27.7,4.02,16.1,2.11.0+cu130,1.0.30,Tesla T4
+mobilenetv3_large_seed42,mobilenetv3_large,mobilenetv3_large_100.ra_in1k,42,0.2140272855758667,0.9559782608695652,0.9488768288681111,25,28,29.6,4.21,16.9,2.11.0+cu130,1.0.30,Tesla T4
+mobilenetv3_large_seed43,mobilenetv3_large,mobilenetv3_large_100.ra_in1k,43,0.21263203024864197,0.9581521739130435,0.9512968317854943,21,26,25.3,4.21,16.9,2.11.0+cu130,1.0.30,Tesla T4
+mobilenetv3_large_seed44,mobilenetv3_large,mobilenetv3_large_100.ra_in1k,44,0.2522794008255005,0.9521739130434783,0.945126068172985,21,26,24.7,4.21,16.9,2.11.0+cu130,1.0.30,Tesla T4

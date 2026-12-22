@@ -1,0 +1,4 @@
+model,runs,val_macro_f1,test_macro_f1,test_accuracy
+MobileNetV3-Large,3,94.84,94.99,95.67
+EfficientNet-B0,3,95.75,95.92,96.45
+ConvNeXt-Tiny,1,97.41,97.65,98.15

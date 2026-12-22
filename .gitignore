@@ -1,0 +1,58 @@
+# Secrets
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+*credentials*.json
+
+# Dataset, private photos, and downloaded Kaggle outputs
+/data/
+/field_test/
+/parity/
+*.zip
+
+# Training artifacts. Only the exported website model is committed.
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+!/model/model.onnx
+
+# Working reports: code review, QA runs, and tidy-up plans
+/.tidy/
+/code-review/
+/qa/
+
+# Tests of the page. They belong with the page code in the portfolio site repository.
+/web/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.ruff_cache/
+
+# Web
+node_modules/
+test-results/
+playwright-report/
+coverage/
+dist/
+*.log
+
+# Local settings (the preview setting points at a folder on this computer)
+.claude/
+*.local
+*.local.*
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

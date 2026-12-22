@@ -1,0 +1,58 @@
+{
+  "quick_test": false,
+  "final": {
+    "model": "MobileNetV3-Large",
+    "run": "mobilenetv3_large_seed43",
+    "photos": 1841,
+    "correct": 1756,
+    "accuracy": 0.9538294405214557,
+    "macro_f1": 0.9459518312835264,
+    "macro_f1_95": [
+      0.9339,
+      0.9564
+    ],
+    "ece_before": 0.028428066895482034,
+    "ece_after": 0.008807701505993944,
+    "right_answers_sent_to_unsure": 0.04726651480637813,
+    "wrong_answers_sent_to_unsure": 0.7058823529411765,
+    "outside_photos_sent_to_unsure": 0.825,
+    "accuracy_when_sure": 0.9852767962308598
+  },
+  "temperature": 2.0291,
+  "threshold": 0.78,
+  "max_lost_correct": 0.05,
+  "same_answer_as_notebook_02": 1.0,
+  "onnx_optimization": {
+    "mobilenetv3_large": "all",
+    "convnext_tiny": "all",
+    "efficientnet_b0": null
+  },
+  "chosen_by": {
+    "macro_f1_points": {
+      "mobilenetv3_large": 94.84,
+      "efficientnet_b0": 95.75,
+      "convnext_tiny": 97.41
+    },
+    "convnext_minus_efficientnet": 1.65,
+    "convnext_minus_efficientnet_95": [
+      0.83,
+      2.4
+    ],
+    "efficientnet_minus_mobilenet": 0.91,
+    "efficientnet_minus_mobilenet_95": [
+      0.16,
+      1.64
+    ],
+    "distillation_needed": false,
+    "choice": "mobilenetv3_large",
+    "best_run_of_choice": "mobilenetv3_large_seed43"
+  },
+  "processor": "AVX512",
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "timm": "1.0.30",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0"
+  }
+}
